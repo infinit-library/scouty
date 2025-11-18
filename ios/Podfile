@@ -1,0 +1,113 @@
+# Transform this into a `node_require` generic function:
+def node_require(script)
+  # Resolve script with node to allow for hoisting
+  require Pod::Executable.execute_command('node', ['-p',
+    "require.resolve(
+      '#{script}',
+      {paths: [process.argv[1]]},
+    )", __dir__]).strip
+end
+
+# Use it to require both react-native's and this package's scripts:
+node_require('react-native/scripts/react_native_pods.rb')
+node_require('react-native-permissions/scripts/setup.rb')
+
+platform :ios, '16.6'
+prepare_react_native_project!
+
+# ⬇️ uncomment the permissions you need
+setup_permissions([
+  'Camera',
+  'Microphone',
+  'PhotoLibrary',
+  'PhotoLibraryAddOnly'
+])
+
+linkage = ENV['USE_FRAMEWORKS']
+if linkage != nil
+  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+end
+
+target 'ScoutyApp' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    # An absolute path to your application root.
+    :app_path => "#{Pod::Config.instance.installation_root}/..",
+    # Disable New Architecture to resolve compatibility issues
+    :new_arch_enabled => false,
+    # Enable Hermes to resolve React Native Reanimated compatibility issues
+    :hermes_enabled => true
+  )
+
+  pod 'RNFS', :path => '../node_modules/react-native-fs'
+  pod 'AgoraRtcEngine_iOS'
+  pod 'Socket.IO-Client-Swift'
+  
+  pre_install do |installer|
+    Pod::Installer::Xcode::TargetValidator.send(:define_method, :verify_no_static_framework_transitive_dependencies) {}
+  end
+
+  post_install do |installer|
+    # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false,
+      # :ccache_enabled => true
+    )
+    
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.6'
+        config.build_settings['TARGETED_DEVICE_FAMILY'] = '1,2'
+        
+        # Fix C++ compilation issues
+        config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= ['$(inherited)']
+        config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] << 'FOLLY_NO_CONFIG=1'
+        config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] << 'FOLLY_MOBILE=1'
+        config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] << 'FOLLY_USE_LIBCPP=1'
+        
+        # Fix template instantiation errors
+        config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++20'
+        config.build_settings['CLANG_CXX_LIBRARY'] = 'libc++'
+        
+        # Additional compiler flags to fix build issues
+        config.build_settings['OTHER_CPLUSPLUSFLAGS'] = '$(inherited) -DFOLLY_NO_CONFIG -DFOLLY_MOBILE=1 -DFOLLY_USE_LIBCPP=1'
+        
+        # Disable problematic warnings
+        config.build_settings['WARNING_CFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+        config.build_settings['OTHER_CFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+        config.build_settings['OTHER_CPLUSPLUSFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+        config.build_settings['GCC_TREAT_WARNINGS_AS_ERRORS'] = 'NO'
+        config.build_settings['CLANG_WARN_DOCUMENTATION_COMMENTS'] = 'NO'
+        
+        # Force VisionCamera to use iOS 16.6+ to resolve UIWindowScene availability
+        if target.name == 'VisionCamera'
+          config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.6'
+        end
+        
+        # Fix for React Native 0.76.7 with Xcode 16.3
+        if target.name.include?('React') || target.name.include?('Yoga') || target.name.include?('glog') || target.name.include?('fmt') || target.name.include?('RCT-Folly')
+          config.build_settings['CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER'] = 'NO'
+          config.build_settings['CLANG_WARN_DOCUMENTATION_COMMENTS'] = 'NO'
+          config.build_settings['GCC_TREAT_WARNINGS_AS_ERRORS'] = 'NO'
+          config.build_settings['WARNING_CFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+          config.build_settings['OTHER_CFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+          config.build_settings['OTHER_CPLUSPLUSFLAGS'] = '$(inherited) -Wno-documentation -Wno-unreachable-code -Wno-error=return-type -Wno-error=documentation'
+        end
+      end
+    end
+    
+    # Fix for VisionCamera iOS version compatibility
+    installer.generated_projects.each do |project|
+      project.targets.each do |target|
+        target.build_configurations.each do |config|
+          config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.6'
+        end
+      end
+    end
+  end
+end

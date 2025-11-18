@@ -1,0 +1,998 @@
+'notification props', { name: 'ユーザー② Luffy',
+  chatType: 'individual',
+  photo: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/https%3A//scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1748589810021.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T080008Z&X-Amz-Expires=3600&X-Amz-Signature=a466b119ef1fe8fe8b6c2d2dde0b24762194ea09ca525a216d95fd14e34babda&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  lastSeen: '2025-07-29T07:52:14.243Z',
+  device_id: '10393d14-913d-4708-a31b-2b03079f260e',
+  receiverId: '681ef69980d72153aab1c037',
+  memberCount: undefined,
+  groupAvatar: undefined,
+  onGroupInfoPress: undefined }
+'user', { group: null,
+  storeManager: null,
+  _id: '682dd9693d48512be699eeeb',
+  firstName: 'Son',
+  lastName: 'Goku',
+  phoneNumber: '03348607182',
+  address: 'Fdgdfgd',
+  dob: '1997-05-21T13:46:19.000Z',
+  device_id: 'ad848b44-a142-4b31-8b69-3dbff9819f8c',
+  role: 'user',
+  lastSeen: '2025-07-29T07:44:59.481Z',
+  governmentID: 'governmentIds/awzqwr-C6186949-DD6F-4E77-ACCA-4F7048BE8585',
+  status: 'approved',
+  accountVerified: true,
+  profilePicture: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  newMessageNotification: true,
+  newBulletinNotification: true,
+  likesAndCommentsNotification: true,
+  requestsNotification: true,
+  attendanceNotification: true,
+  createdAt: '2025-05-21T13:47:21.525Z',
+  updatedAt: '2025-07-29T07:44:59.482Z',
+  __v: 0,
+  symbols: '■♠♥♥',
+  voip_token: '9a1f98e5eb03e4704a9e8ea0bb75ec2595fc0925eebcf6f4a7a2e97c19a31dae',
+  displayName: 'Son Goku',
+  profilePictureUrl: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  profilePictureKey: 'uploads/1753338386021.jpg' }
+📡 Removing event listeners for: chat_6839884d274ff2f6ec1f6eac_1753776034864
+Error setting property 'pointerEvents' of RNSScreenStackHeaderConfig with tag #160099: UIView base class does not support pointerEvent value: box-none
+'[AGORA INIT] Joining channel with localUid:', 2019352571, 'channelName:', 'call-682dd9693d48512be699eeeb'
+[2025-07-29 13:00:39.580][20613076][I][iris_rtc_api_engine.cc:436] api name RtcEngine_initialize_0320339 params "{"context":{"appId":"b85***************b5c"}}"
+[2025-07-29 13:00:39.677][20613076][I][iris_rtc_rendering_impl.cc:64] initialize rendering
+[2025-07-29 13:00:39.678][20613076][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 5219966168
+[2025-07-29 13:00:39.678][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_initialize_0320339 result 0 outdata {"result":0}
+[2025-07-29 13:00:39.678][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setAppType params "{"appType":8}"
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setAppType result 0 outdata {"result":0}
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setChannelProfile_a78fa4f params "{"profile":1}"
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setChannelProfile_a78fa4f result 0 outdata {"result":0}
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setClientRole_3426fa6 params "{"role":1}"
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setClientRole_3426fa6 result 0 outdata {"result":0}
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setLogFilter_2626ac7 params "{"filter":2063}"
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setLogFilter_2626ac7 result 0 outdata {"result":0}
+[2025-07-29 13:00:39.679][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_enableAudio params "{}"
+[2025-07-29 13:00:39.680][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_enableAudio result 0 outdata {"result":0}
+'🎤 [AUDIO] Audio enabled:', 0
+[2025-07-29 13:00:39.680][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setEnableSpeakerphone_5039d15 params "{"speakerOn":false}"
+[2025-07-29 13:00:39.680][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setEnableSpeakerphone_5039d15 result 0 outdata {"result":-3}
+[2025-07-29 13:00:39.680][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setDefaultAudioRouteToSpeakerphone_5039d15 params "{"defaultToSpeaker":false}"
+[2025-07-29 13:00:39.680][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setDefaultAudioRouteToSpeakerphone_5039d15 result 0 outdata {"result":0}
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setAudioProfile_d944543 params "{"profile":0,"scenario":0}"
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setAudioProfile_d944543 result 0 outdata {"result":0}
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_aec\": true}"}"
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_ns\": true}"}"
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_agc\": true}"}"
+[2025-07-29 13:00:39.681][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:39.682][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.volume_boost_value\": 5}"}"
+[2025-07-29 13:00:39.682][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:39.682][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_enableAudioVolumeIndication_39794a0 params "{"interval":1000,"smooth":3,"reportVad":true}"
+[2025-07-29 13:00:39.684][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_enableAudioVolumeIndication_39794a0 result 0 outdata {"result":0}
+'🎤 [AUDIO] Volume indication enabled:', 0
+[2025-07-29 13:00:39.685][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_registerEventHandler_5fc0465 params "{}"
+[2025-07-29 13:00:39.685][20613076][I][iris_rtc_api_engine.cc:490] api name RtcEngine_registerEventHandler_5fc0465 extened params "{"event":4611165760}"
+[2025-07-29 13:00:39.685][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_registerEventHandler_5fc0465 result 0 outdata {"result":0}
+📡 Removing event listeners for: chat_6839884d274ff2f6ec1f6eac_1753776034864
+📡 Adding event listeners for: chat_6839884d274ff2f6ec1f6eac_1753776034864
+'🔍 Current WebSocket state:', 'connected', 'Socket connected:', true
+✅ WebSocket already connected, updating UI state
+'user', { group: null,
+  storeManager: null,
+  _id: '682dd9693d48512be699eeeb',
+  firstName: 'Son',
+  lastName: 'Goku',
+  phoneNumber: '03348607182',
+  address: 'Fdgdfgd',
+  dob: '1997-05-21T13:46:19.000Z',
+  device_id: 'ad848b44-a142-4b31-8b69-3dbff9819f8c',
+  role: 'user',
+  lastSeen: '2025-07-29T07:44:59.481Z',
+  governmentID: 'governmentIds/awzqwr-C6186949-DD6F-4E77-ACCA-4F7048BE8585',
+  status: 'approved',
+  accountVerified: true,
+  profilePicture: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  newMessageNotification: true,
+  newBulletinNotification: true,
+  likesAndCommentsNotification: true,
+  requestsNotification: true,
+  attendanceNotification: true,
+  createdAt: '2025-05-21T13:47:21.525Z',
+  updatedAt: '2025-07-29T07:44:59.482Z',
+  __v: 0,
+  symbols: '■♠♥♥',
+  voip_token: '9a1f98e5eb03e4704a9e8ea0bb75ec2595fc0925eebcf6f4a7a2e97c19a31dae',
+  displayName: 'Son Goku',
+  profilePictureUrl: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  profilePictureKey: 'uploads/1753338386021.jpg' }
+'🔄 [DEBUG] isIncoming', false
+'🔄 [DEBUG] uidToJoin', 2019352571
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f12e0, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1327f1280, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f0fe0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+'[AGORA] Joining channel', 'call-682dd9693d48512be699eeeb', 'with UID', 2019352571
+[2025-07-29 13:00:39.874][20613076][I][iris_rtc_api_engine.cc:436] api name RtcEngine_joinChannel_cdbb747 params "{"token":"007e***************LSoz","channelId":"call-682dd9693d48512be699eeeb","uid":2019352571,"options":{}}"
+[2025-07-29 13:00:39.874][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_joinChannel_cdbb747 result 0 outdata {"result":0}
+'[AGORA INIT] Join channel result:', 0
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f2550, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1327f25b0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f2850, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+LOG SocketEngine: Got message: 42["userStatus",{"userId":"682dd9693d48512be699eeeb","status":"online","lastSeen":"2025-07-29T08:00:40.232Z"}]
+LOG SocketParser: Parsing 2["userStatus",{"userId":"682dd9693d48512be699eeeb","status":"online","lastSeen":"2025-07-29T08:00:40.232Z"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [userStatus, {
+    lastSeen = "2025-07-29T08:00:40.232Z";
+    status = online;
+    userId = 682dd9693d48512be699eeeb;
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: userStatus with data: [{
+    lastSeen = "2025-07-29T08:00:40.232Z";
+    status = online;
+    userId = 682dd9693d48512be699eeeb;
+}]
+'🎤 [LOCAL AUDIO] State changed:', { state: 1, reason: 0 }
+🎤 [LOCAL AUDIO] Local audio is recording
+'🎤 [LOCAL AUDIO] State changed:', { state: 2, reason: 0 }
+'👤 [DEBUG] onJoinChannelSuccess', { connection: 
+   { channelId: 'call-682dd9693d48512be699eeeb',
+     localUid: 2019352571 },
+  elapsed: 443 }
+'🎤 [AUDIO VOLUME] Speakers detected:', 0
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', []
+🎤 [AUDIO VOLUME] No speakers detected
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 39
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 39, vad: 0 } ]
+🔊 [DEBUG] Starting ringback sound for outgoing call
+'🎤 [AUDIO VOLUME] Speakers detected:', 0
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', []
+🎤 [AUDIO VOLUME] No speakers detected
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 105
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 105, vad: 0 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 0
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', []
+🎤 [AUDIO VOLUME] No speakers detected
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 104
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 104, vad: 1 } ]
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:00:43.041Z' }
+'👤 [DEBUG] Remote user joined channel', { remoteUid: 1520914990, elapsed: 3176 }
+'👤 [DEBUG] Remote user joined channel', { remoteUid: 1520914990, elapsed: 3176 }
+'🎤 [AUDIO VOLUME] Speakers detected:', 0
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', []
+🎤 [AUDIO VOLUME] No speakers detected
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 60
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 60, vad: 1 } ]
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f0020, 
+inputs = (
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f1f50, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f1f40, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1327f26d0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f28b0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:00:44.061Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1023ms
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f2790, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1327f26d0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = (null)>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f2850, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+'userData', true
+'user', { group: null,
+  storeManager: null,
+  _id: '682dd9693d48512be699eeeb',
+  firstName: 'Son',
+  lastName: 'Goku',
+  phoneNumber: '03348607182',
+  address: 'Fdgdfgd',
+  dob: '1997-05-21T13:46:19.000Z',
+  device_id: 'ad848b44-a142-4b31-8b69-3dbff9819f8c',
+  role: 'user',
+  lastSeen: '2025-07-29T07:44:59.481Z',
+  governmentID: 'governmentIds/awzqwr-C6186949-DD6F-4E77-ACCA-4F7048BE8585',
+  status: 'approved',
+  accountVerified: true,
+  profilePicture: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  newMessageNotification: true,
+  newBulletinNotification: true,
+  likesAndCommentsNotification: true,
+  requestsNotification: true,
+  attendanceNotification: true,
+  createdAt: '2025-05-21T13:47:21.525Z',
+  updatedAt: '2025-07-29T07:44:59.482Z',
+  __v: 0,
+  symbols: '■♠♥♥',
+  voip_token: '9a1f98e5eb03e4704a9e8ea0bb75ec2595fc0925eebcf6f4a7a2e97c19a31dae',
+  displayName: 'Son Goku',
+  profilePictureUrl: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  profilePictureKey: 'uploads/1753338386021.jpg' }
+LOG SocketEngine: Got message: 42["call:accepted",{"channelName":"call-682dd9693d48512be699eeeb"}]
+LOG SocketParser: Parsing 2["call:accepted",{"channelName":"call-682dd9693d48512be699eeeb"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [call:accepted, {
+    channelName = "call-682dd9693d48512be699eeeb";
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: call:accepted with data: [{
+    channelName = "call-682dd9693d48512be699eeeb";
+}]
+call:accepted received: [{
+    channelName = "call-682dd9693d48512be699eeeb";
+}]
+'📞 [DEBUG] [CALL] call:accepted event received', { channelName: 'call-682dd9693d48512be699eeeb' }
+🔇 [DEBUG] Stopping ringback sound - call accepted
+'🎤 [AUDIO VOLUME] Speakers detected:', 0
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', []
+🎤 [AUDIO VOLUME] No speakers detected
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 63
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 63, vad: 1 } ]
+LOG SocketEngine: Got message: 42["userStatus",{"userId":"681ef69980d72153aab1c037","status":"online","lastSeen":"2025-07-29T08:00:44.905Z"}]
+LOG SocketParser: Parsing 2["userStatus",{"userId":"681ef69980d72153aab1c037","status":"online","lastSeen":"2025-07-29T08:00:44.905Z"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [userStatus, {
+    lastSeen = "2025-07-29T08:00:44.905Z";
+    status = online;
+    userId = 681ef69980d72153aab1c037;
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: userStatus with data: [{
+    lastSeen = "2025-07-29T08:00:44.905Z";
+    status = online;
+    userId = 681ef69980d72153aab1c037;
+}]
+LOG SocketEngine: Got message: 42["call:accepted",{"channelName":"call-682dd9693d48512be699eeeb"}]
+LOG SocketParser: Parsing 2["call:accepted",{"channelName":"call-682dd9693d48512be699eeeb"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [call:accepted, {
+    channelName = "call-682dd9693d48512be699eeeb";
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: call:accepted with data: [{
+    channelName = "call-682dd9693d48512be699eeeb";
+}]
+call:accepted received: [{
+    channelName = "call-682dd9693d48512be699eeeb";
+}]
+'📞 [DEBUG] [CALL] call:accepted event received', { channelName: 'call-682dd9693d48512be699eeeb' }
+🔇 [DEBUG] Stopping ringback sound - call accepted
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 1, reason: 6, elapsed: 5406 }
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 2, reason: 6, elapsed: 5424 }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 3, reason: 1, elapsed: 6622 }
+🔊 [REMOTE AUDIO] Remote audio is playing
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 79
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 79, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 46
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 46, vad: 1 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 2, reason: 2, elapsed: 8624 }
+'🔍 [VOICE ACTIVITY] Remote voice activity check:', { remoteUserJoined: true,
+  remoteAudioEnabled: true,
+  remoteVolume: 0,
+  lastSpeakers: [ { uid: 0, volume: 60, vad: 1 } ],
+  isInChannel: true,
+  isCallActive: true,
+  isCallAccepted: true }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 10
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 10, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 45
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 45, vad: 0 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 155
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 155, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 4
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 4, vad: 1 } ]
+'🔍 [VOICE ACTIVITY] Remote voice activity check:', { remoteUserJoined: true,
+  remoteAudioEnabled: true,
+  remoteVolume: 0,
+  lastSpeakers: [ { uid: 0, volume: 60, vad: 1 } ],
+  isInChannel: true,
+  isCallActive: true,
+  isCallAccepted: true }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 39
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 39, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 1
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 1, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 1 } ]
+LOG SocketEngine: Got message: 2
+LOG SocketEngine: Writing ws:  has data: false
+LOG SocketIOClient{/}: Handling event: ping with data: []
+LOG SocketEngineWebSocket: Sending ws:  as type: 3
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:00:58.044Z' }
+💓 Sending heartbeat ping
+💓 Heartbeat pong received
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 198
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 198, vad: 1 } ]
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:00:59.081Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1040ms
+'userData', true
+'user', { group: null,
+  storeManager: null,
+  _id: '682dd9693d48512be699eeeb',
+  firstName: 'Son',
+  lastName: 'Goku',
+  phoneNumber: '03348607182',
+  address: 'Fdgdfgd',
+  dob: '1997-05-21T13:46:19.000Z',
+  device_id: 'ad848b44-a142-4b31-8b69-3dbff9819f8c',
+  role: 'user',
+  lastSeen: '2025-07-29T07:44:59.481Z',
+  governmentID: 'governmentIds/awzqwr-C6186949-DD6F-4E77-ACCA-4F7048BE8585',
+  status: 'approved',
+  accountVerified: true,
+  profilePicture: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  newMessageNotification: true,
+  newBulletinNotification: true,
+  likesAndCommentsNotification: true,
+  requestsNotification: true,
+  attendanceNotification: true,
+  createdAt: '2025-05-21T13:47:21.525Z',
+  updatedAt: '2025-07-29T07:44:59.482Z',
+  __v: 0,
+  symbols: '■♠♥♥',
+  voip_token: '9a1f98e5eb03e4704a9e8ea0bb75ec2595fc0925eebcf6f4a7a2e97c19a31dae',
+  displayName: 'Son Goku',
+  profilePictureUrl: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1753338386021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2FXAECYGTJMUHMWQ%2F20250729%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20250729T074502Z&X-Amz-Expires=3600&X-Amz-Signature=1ad98ace04e95aefd74fc3e20d09568b1ff783ebab5dee0773e84531e6b250f5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject',
+  profilePictureKey: 'uploads/1753338386021.jpg' }
+'🔍 [VOICE ACTIVITY] Remote voice activity check:', { remoteUserJoined: true,
+  remoteAudioEnabled: true,
+  remoteVolume: 0,
+  lastSpeakers: [ { uid: 0, volume: 60, vad: 1 } ],
+  isInChannel: true,
+  isCallActive: true,
+  isCallAccepted: true }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 214
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 214, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 8
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 8, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 8
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 8, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 8
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 8, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 35
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 35, vad: 1 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 3, reason: 1, elapsed: 22635 }
+🔊 [REMOTE AUDIO] Remote audio is playing
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'🔍 [VOICE ACTIVITY] Remote voice activity check:', { remoteUserJoined: true,
+  remoteAudioEnabled: true,
+  remoteVolume: 0,
+  lastSpeakers: [ { uid: 0, volume: 60, vad: 1 } ],
+  isInChannel: true,
+  isCallActive: true,
+  isCallAccepted: true }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 67
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 67, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 2, reason: 2, elapsed: 24636 }
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 0, vad: 0 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 0
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 0, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 179
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 179, vad: 1 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 3, reason: 1, elapsed: 26639 }
+🔊 [REMOTE AUDIO] Remote audio is playing
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 128
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 128, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 108
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 108, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 18
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 1520914990, volume: 18, vad: 1 } ]
+'🎤 [AUDIO VOLUME] Speakers detected:', 1
+'🎤 [AUDIO VOLUME] Total volume:', 37
+'🎤 [AUDIO VOLUME] All speakers:', [ { uid: 0, volume: 37, vad: 1 } ]
+'🔊 [REMOTE AUDIO] State changed:', { remoteUid: 1520914990, state: 2, reason: 2, elapsed: 28642 }
+[2025-07-29 13:01:08.732][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_leaveChannel params "{}"
+[2025-07-29 13:01:08.738][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_leaveChannel result 0 outdata {"result":0}
+[2025-07-29 13:01:08.738][20613076][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:08.738][20613076][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:08.738][20613076][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:08.738][20613076][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_unregisterEventHandler_5fc0465 params "{}"
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_api_engine.cc:490] api name RtcEngine_unregisterEventHandler_5fc0465 extened params "{"event":4611165760}"
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_unregisterEventHandler_5fc0465 result 0 outdata {"result":0}
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:08.739][20613076][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f1b20, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1327f1b80, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f18e0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1327f1b20, 
+inputs = (
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1327f0130, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+'🔌 [DEBUG] [SOCKET] Disconnected:', 'io client disconnect'
+ℹ️ [CallEventBridge] No pending call data file to remove
+'userData', true
+📡 Removing event listeners for: bottomtabs_1753775532905
+📡 Removing event listeners for: chat_6839884d274ff2f6ec1f6eac_1753776034864
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:09.094][20613076][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:09.094][20613076][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+📡 Removing event listeners for: chat_6839884d274ff2f6ec1f6eac_1753776034864
+Checking if should show clock-in reminder...
+📡 Removing event listeners for: bottomtabs_1753776069001
+'🔧 [BottomTabs] token:', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MmRkOTY5M2Q0ODUxMmJlNjk5ZWVlYiIsImlhdCI6MTc1Mzc2NjgzNiwiZXhwIjoxNzU2MzU4ODM2fQ.9A-VJ9tR2Suw34WZ1iGUvbTAqF4lH2vag8oL2JxtGbQ'
+📡 Adding event listeners for: bottomtabs_1753776069001
+✅ Using existing WebSocket connection
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:01:09.105Z' }
+'Current hour:', 13
+'Last popup date from storage:', '2025-07-29T05:27:18.952Z'
+'Is different day:', false
+'Last popup date:', Tue Jul 29 2025 10:27:18 GMT+0500
+'Current date:', Tue Jul 29 2025 13:01:09 GMT+0500
+Error setting property 'pointerEvents' of RNSScreenStackHeaderConfig with tag #160615: UIView base class does not support pointerEvent value: box-none
+'🌐 [API Request] GET attendance/today', { timeout: 15000, timestamp: '2025-07-29T08:01:09.119Z' }
+
+
+Device two 
+
+=====================
+💓 Sending heartbeat ping
+💓 Heartbeat pong received
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:00:30.297Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1459ms
+'userData', true
+LOG SocketEngine: Got message: 2
+LOG SocketEngine: Writing ws:  has data: false
+LOG SocketIOClient{/}: Handling event: ping with data: []
+LOG SocketEngineWebSocket: Sending ws:  as type: 3
+LOG SocketEngine: Got message: 42["userStatus",{"userId":"682dd9693d48512be699eeeb","status":"online","lastSeen":"2025-07-29T08:00:40.232Z"}]
+LOG SocketParser: Parsing 2["userStatus",{"userId":"682dd9693d48512be699eeeb","status":"online","lastSeen":"2025-07-29T08:00:40.232Z"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [userStatus, {
+    lastSeen = "2025-07-29T08:00:40.232Z";
+    status = online;
+    userId = 682dd9693d48512be699eeeb;
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: userStatus with data: [{
+    lastSeen = "2025-07-29T08:00:40.232Z";
+    status = online;
+    userId = 682dd9693d48512be699eeeb;
+}]
+LOG SocketEngine: Got message: 42["call-request",{"callerId":"682dd9693d48512be699eeeb","channelName":"call-682dd9693d48512be699eeeb","callerName":"Son Goku","callerImage":"uploads/1753338386021.jpg","device_id":"10393d14-913d-4708-a31b-2b03079f260e"}]
+LOG SocketParser: Parsing 2["call-request",{"callerId":"682dd9693d48512be699eeeb","channelName":"call-682dd9693d48512be699eeeb","callerName":"Son Goku","callerImage":"uploads/1753338386021.jpg","device_id":"10393d14-913d-4708-a31b-2b03079f260e"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [call-request, {
+    callerId = 682dd9693d48512be699eeeb;
+    callerImage = "uploads/1753338386021.jpg";
+    callerName = "Son Goku";
+    channelName = "call-682dd9693d48512be699eeeb";
+    "device_id" = "10393d14-913d-4708-a31b-2b03079f260e";
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: call-request with data: [{
+    callerId = 682dd9693d48512be699eeeb;
+    callerImage = "uploads/1753338386021.jpg";
+    callerName = "Son Goku";
+    channelName = "call-682dd9693d48512be699eeeb";
+    "device_id" = "10393d14-913d-4708-a31b-2b03079f260e";
+}]
+📨 [AppDelegate] VoIP Push通知受信
+📋 [AppDelegate] Payload: [AnyHashable("callerName"): Son  Goku, AnyHashable("remoteUid"): 1520914990, AnyHashable("callerId"): 682dd9693d48512be699eeeb, AnyHashable("type"): voip_call, AnyHashable("callerImage"): uploads/1753338386021.jpg, AnyHashable("timestamp"): 2025-07-29T08:00:40.824Z, AnyHashable("isCall"): 1, AnyHashable("channelName"): call-682dd9693d48512be699eeeb, AnyHashable("custom"): {
+    a =     {
+        data =         {
+            callerId = 682dd9693d48512be699eeeb;
+            callerImage = "uploads/1753338386021.jpg";
+            callerName = "Son  Goku";
+            channelName = "call-682dd9693d48512be699eeeb";
+            type = call;
+        };
+        isCall = 1;
+        type = "voip_call";
+    };
+}, AnyHashable("duration"): 0, AnyHashable("aps"): {
+    alert =     {
+        body = "Son  Goku\U304b\U3089\U7740\U4fe1\U4e2d";
+        title = "\U7740\U4fe1";
+    };
+    "content-available" = 1;
+    sound = default;
+}, AnyHashable("token"): 007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9, AnyHashable("status"): missed]
+🔧 [AppDelegate] Push type: PKPushType(_rawValue: PKPushTypeVoIP)
+🔧 [AppDelegate] App state: 0
+🔍 [AppDelegate] VoIP Push Payload: [AnyHashable("callerName"): Son  Goku, AnyHashable("remoteUid"): 1520914990, AnyHashable("callerId"): 682dd9693d48512be699eeeb, AnyHashable("type"): voip_call, AnyHashable("callerImage"): uploads/1753338386021.jpg, AnyHashable("timestamp"): 2025-07-29T08:00:40.824Z, AnyHashable("isCall"): 1, AnyHashable("channelName"): call-682dd9693d48512be699eeeb, AnyHashable("custom"): {
+    a =     {
+        data =         {
+            callerId = 682dd9693d48512be699eeeb;
+            callerImage = "uploads/1753338386021.jpg";
+            callerName = "Son  Goku";
+            channelName = "call-682dd9693d48512be699eeeb";
+            type = call;
+        };
+        isCall = 1;
+        type = "voip_call";
+    };
+}, AnyHashable("duration"): 0, AnyHashable("aps"): {
+    alert =     {
+        body = "Son  Goku\U304b\U3089\U7740\U4fe1\U4e2d";
+        title = "\U7740\U4fe1";
+    };
+    "content-available" = 1;
+    sound = default;
+}, AnyHashable("token"): 007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9, AnyHashable("status"): missed]
+📞 [AppDelegate] Simplified call detection: callerName=Son  Goku, callerId=682dd9693d48512be699eeeb
+📞 [AppDelegate] Call detected, reporting to CallKit
+displayIncomingCall called: ["channelName": call-682dd9693d48512be699eeeb, "callerId": 682dd9693d48512be699eeeb, "remoteUid": 1520914990, "receiverId": "681ef69980d72153aab1c037", "token": "007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9", "callerName": Son  Goku, "callerImage": uploads/1753338386021.jpg, "type": call]
+📞 [AppDelegate] Reporting call to CallKit: Son  Goku
+✅ [AppDelegate] CallKit call reported successfully
+🔧 [AppDelegate] Agora通話開始 callData: ["channelName": call-682dd9693d48512be699eeeb, "callerId": "682dd9693d48512be699eeeb", "remoteUid": 1520914990, "receiverId": "681ef69980d72153aab1c037", "token": "007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9", "callerName": "Son  Goku", "callerImage": uploads/1753338386021.jpg, "type": call]
+📞 [AppDelegate] Agora通話パラメータ: channel=call-682dd9693d48512be699eeeb, receiverUid=1520914990
+🔧 [AppDelegate] Configuring audio session for voice call
+🔧 [AgoraManager] Initializing Agora Engine
+🔄 [AgoraManager] Destroying existing engine
+🔍 [AgoraManager] Engine connection state: 1
+ [AgoraManager] setAudioProfile result: 0
+ [AgoraManager] setAudioScenario result: 0
+🔊 [AgoraManager] enableAudio result: 0
+🔊 [AgoraManager] enableAudioVolumeIndication result: 0
+🔧 [AgoraManager] Configuring audio session for voice calls
+✅ [AgoraManager] Microphone permission granted
+✅ [AgoraManager] Audio session configured for voice calls
+📊 [AgoraManager] Audio session state:
+  Category: AVAudioSessionCategory(_rawValue: AVAudioSessionCategoryPlayAndRecord)
+  Mode: AVAudioSessionMode(_rawValue: AVAudioSessionModeVoiceChat)
+  Input Gain: 1.0
+  Record Permission: AVAudioSessionRecordPermission(rawValue: 1735552628)
+✅ [AgoraManager] Agora Engine initialized successfully
+✅ [AppDelegate] Agoraエンジン再初期化完了
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1531487c0, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153148a90, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x15314a020, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+✅ [AppDelegate] VoIP push completion called
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149140, 
+inputs = (
+); 
+outputs = (
+)>
+📞 [AgoraManager] Joining channel: [call-682dd9693d48512be699eeeb]
+🔑 [AgoraManager] Using token: [007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9]
+🆔 [AgoraManager] Using uid: 1520914990
+🔧 [AgoraManager] Configuring audio session for voice calls
+✅ [AgoraManager] Microphone permission granted
+❌ [AgoraManager] Failed to configure audio session: Error Domain=NSOSStatusErrorDomain Code=561017449 "Session activation failed" UserInfo={NSLocalizedDescription=Session activation failed}
+✅ [AgoraManager] Successfully joined channel: call-682dd9693d48512be699eeeb, UID: 1520914990
+[Mic][AgoraManager] enableLocalAudio(true) result: success
+[Mic][AgoraManager] muteLocalAudioStream(false) result: success
+[Mic][AgoraManager] Local audio explicitly unmuted
+[Mic][AgoraManager] Audio session after join:
+  Category: AVAudioSessionCategory(_rawValue: AVAudioSessionCategoryPlayAndRecord)
+  Mode: AVAudioSessionMode(_rawValue: AVAudioSessionModeDefault)
+  Input Gain: 1.0
+  Record Permission: AVAudioSessionRecordPermission(rawValue: 1735552628)
+✅ [AppDelegate] Agoraチャンネル参加完了
+✅ [AppDelegate] CallKit call reported as connected after Agora join
+🔇 [AgoraManager] Setting muted: false
+[Mic][AgoraManager] muteLocalAudioStream(false) result: success
+✅ [AgoraManager] Mute setting applied successfully
+✅ [AppDelegate] Microphone unmuted
+🔊 [AgoraManager] Setting speakerphone: false
+✅ [AgoraManager] Speakerphone setting applied successfully
+✅ [AppDelegate] Initial speaker mode set to earpiece
+👤 [AgoraManager] Remote user joined: UID 2019352571
+🔇 [AgoraManager] Setting muted: false
+[Mic][AgoraManager] muteLocalAudioStream(false) result: success
+✅ [AgoraManager] Mute setting applied successfully
+✅ [AppDelegate] Microphone unmute confirmed
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:00:43.844Z' }
+📞 [AppDelegate] 通話応答
+🔧 [AppDelegate] 通話応答: 682dd9693d48512be699eeeb, call-682dd9693d48512be699eeeb
+LOG SocketIOClient{/}: Emitting: 2["call:accepted",{"receiverId":"682dd9693d48512be699eeeb","channelName":"call-682dd9693d48512be699eeeb"}], Ack: false
+✅ [AppDelegate] CallKit call reported as connected and active
+LOG SocketEngine: Writing ws: 2["call:accepted",{"receiverId":"682dd9693d48512be699eeeb","channelName":"call-682dd9693d48512be699eeeb"}] has data: false
+LOG SocketEngineWebSocket: Sending ws: 2["call:accepted",{"receiverId":"682dd9693d48512be699eeeb","channelName":"call-682dd9693d48512be699eeeb"}] as type: 4
+📞 [CallEventBridge] CallKitCallAnswered notification received
+📞 [CallEventBridge] Call data: ["channelName": call-682dd9693d48512be699eeeb, "callerId": "682dd9693d48512be699eeeb", "remoteUid": 1520914990, "receiverId": "681ef69980d72153aab1c037", "token": "007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9", "callerName": "Son  Goku", "callerImage": uploads/1753338386021.jpg, "type": call]
+✅ [CallEventBridge] CallKitCallAnswered event sent to React Native
+📱 [CallEventBridge] ShowCustomCallScreenAfterCallKitDismissed notification received
+📱 [CallEventBridge] Call data: ["channelName": call-682dd9693d48512be699eeeb, "callerId": "682dd9693d48512be699eeeb", "remoteUid": 1520914990, "receiverId": "681ef69980d72153aab1c037", "token": "007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9", "callerName": "Son  Goku", "callerImage": uploads/1753338386021.jpg, "type": call]
+✅ [CallEventBridge] ShowCustomCallScreenAfterCallKitDismissed event sent to React Native
+call answered
+✅ [App] CallKit応答からの通話画面遷移成功
+Error setting property 'pointerEvents' of RNSScreenStackHeaderConfig with tag #4087: UIView base class does not support pointerEvent value: box-none
+ATAudioSessionClientImpl.mm:281   activation failed. status = 561017449
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149530, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149160, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x1531488f0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔊 [AppDelegate] オーディオセッション有効化
+[Mic][AppDelegate] CallKit didActivate: current route: <AVAudioSessionRouteDescription: 0x153149160, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149270, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148880, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+[Mic][AppDelegate] Built-in mic available: iPhone Microphone
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153148180, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153148460, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153149580, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+LOG SocketEngine: Got message: 42["userStatus",{"userId":"681ef69980d72153aab1c037","status":"online","lastSeen":"2025-07-29T08:00:44.905Z"}]
+LOG SocketParser: Parsing 2["userStatus",{"userId":"681ef69980d72153aab1c037","status":"online","lastSeen":"2025-07-29T08:00:44.905Z"}]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [userStatus, {
+    lastSeen = "2025-07-29T08:00:44.905Z";
+    status = online;
+    userId = 681ef69980d72153aab1c037;
+}]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: userStatus with data: [{
+    lastSeen = "2025-07-29T08:00:44.905Z";
+    status = online;
+    userId = 681ef69980d72153aab1c037;
+}]
+'[CALL ACCEPT] Auto Accepting call with UID:', 1520914990, 'channelName:', 'call-682dd9693d48512be699eeeb'
+'[CALL ACCEPT] Accepting call with UID:', 1520914990, 'channelName:', 'call-682dd9693d48512be699eeeb'
+📞 [DEBUG] [CALL] Initializing Agora after acceptCall
+'[AGORA INIT] Joining channel with localUid:', 1520914990, 'channelName:', 'call-682dd9693d48512be699eeeb'
+[2025-07-29 13:00:44.603][2030844][I][iris_rtc_api_engine.cc:436] api name RtcEngine_initialize_0320339 params "{"context":{"appId":"b85***************b5c"}}"
+[2025-07-29 13:00:44.603][2030844][I][iris_rtc_rendering_impl.cc:64] initialize rendering
+[2025-07-29 13:00:44.603][2030844][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 5572092056
+[2025-07-29 13:00:44.603][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_initialize_0320339 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setAppType params "{"appType":8}"
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setAppType result 0 outdata {"result":0}
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setChannelProfile_a78fa4f params "{"profile":1}"
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setChannelProfile_a78fa4f result 0 outdata {"result":-8}
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setClientRole_3426fa6 params "{"role":1}"
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setClientRole_3426fa6 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setLogFilter_2626ac7 params "{"filter":2063}"
+[2025-07-29 13:00:44.604][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setLogFilter_2626ac7 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.605][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_enableAudio params "{}"
+[2025-07-29 13:00:44.605][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_enableAudio result 0 outdata {"result":0}
+'🎤 [AUDIO] Audio enabled:', 0
+[2025-07-29 13:00:44.605][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setEnableSpeakerphone_5039d15 params "{"speakerOn":false}"
+[2025-07-29 13:00:44.605][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setEnableSpeakerphone_5039d15 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.605][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setDefaultAudioRouteToSpeakerphone_5039d15 params "{"defaultToSpeaker":false}"
+[2025-07-29 13:00:44.606][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setDefaultAudioRouteToSpeakerphone_5039d15 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.606][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setAudioProfile_d944543 params "{"profile":0,"scenario":0}"
+[2025-07-29 13:00:44.607][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setAudioProfile_d944543 result 0 outdata {"result":0}
+[2025-07-29 13:00:44.607][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_aec\": true}"}"
+[2025-07-29 13:00:44.607][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:44.607][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_ns\": true}"}"
+[2025-07-29 13:00:44.607][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.enable_agc\": true}"}"
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_setParameters_3a2037f params "{"parameters":"{\"che.audio.volume_boost_value\": 5}"}"
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_setParameters_3a2037f result 0 outdata {"result":0}
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_enableAudioVolumeIndication_39794a0 params "{"interval":1000,"smooth":3,"reportVad":true}"
+[2025-07-29 13:00:44.608][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_enableAudioVolumeIndication_39794a0 result 0 outdata {"result":0}
+'🎤 [AUDIO] Volume indication enabled:', 0
+[2025-07-29 13:00:44.609][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_registerEventHandler_5fc0465 params "{}"
+[2025-07-29 13:00:44.609][2030844][I][iris_rtc_api_engine.cc:490] api name RtcEngine_registerEventHandler_5fc0465 extened params "{"event":5483094832}"
+[2025-07-29 13:00:44.609][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_registerEventHandler_5fc0465 result 0 outdata {"result":0}
+'🔄 [DEBUG] isIncoming', true
+'🔄 [DEBUG] uidToJoin', 1520914990
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149e60, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1531481e0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153149b10, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149580, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149bc0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = (null)>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148dc0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+'[AGORA] Joining channel', 'call-682dd9693d48512be699eeeb', 'with UID', 1520914990
+[2025-07-29 13:00:44.783][2030844][I][iris_rtc_api_engine.cc:436] api name RtcEngine_joinChannel_cdbb747 params "{"token":"007e***************ECo4","channelId":"call-682dd9693d48512be699eeeb","uid":1520914990,"options":{}}"
+[2025-07-29 13:00:44.783][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_joinChannel_cdbb747 result 0 outdata {"result":-17}
+'[AGORA INIT] Join channel result:', -17
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:00:44.937Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1097ms
+'userData', true
+endCall called
+CallKit call: uuid=30B3EF67-8071-4DC3-A11C-CD95788B56DE, hasConnected=true, hasEnded=false
+Active CallKit calls: [30B3EF67-8071-4DC3-A11C-CD95788B56DE]
+callUUID: 30B3EF67-8071-4DC3-A11C-CD95788B56DE
+Call already ended or in invalid state, forcing CallKit UI to dismiss.
+📱 [CallEventBridge] ShowCustomCallScreenAfterCallKitDismissed notification received
+📱 [CallEventBridge] Call data: ["channelName": call-682dd9693d48512be699eeeb, "callerId": "682dd9693d48512be699eeeb", "remoteUid": 1520914990, "receiverId": "681ef69980d72153aab1c037", "token": "007eJxTYGiwy9974YOg2T+/1sCKhFu3r8wy2yK4I3hlzKytOj/za+QVGJIsTE0NUo0tE5NSjE2SzA0TU9NS0wzTTFPNzc0Tk0yTV9R3ZOzo7ci4WhrOwMjAyMDCwMgAAkxgkhlMsoBJWYbkxJwcXTMLo5QUSzNL4xQTC1NDo6RUM0vL1NTUJC4GQ1MjA0tDE0tLAwCF/Sr9", "callerName": "Son  Goku", "callerImage": uploads/1753338386021.jpg, "type": call]
+✅ [CallEventBridge] ShowCustomCallScreenAfterCallKitDismissed event sent to React Native
+call answered
+✅ [App] CallKit応答からの通話画面遷移成功
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153148e20, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x1531484d0, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148bc0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149580, 
+inputs = (
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148150, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+🔇 [AppDelegate] CallKit audio session deactivated by system
+✅ [AppDelegate] CallKit audio session deactivated by system
+[PERF ASSETS] Loading image at size {3000, 2002}, which is larger than the screen size {1170, 2532}
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:00:58.843Z' }
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149020, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149830, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148150, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153148150, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149690, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = (null)>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148620, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:00:59.940Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1099ms
+'userData', true
+LOG SocketEngine: Got message: 2
+LOG SocketEngine: Writing ws:  has data: false
+LOG SocketIOClient{/}: Handling event: ping with data: []
+LOG SocketEngineWebSocket: Sending ws:  as type: 3
+👋 [AgoraManager] Remote user left: UID 2019352571, reason: 0
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x1531491d0, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149580, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148cc0, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153149040, 
+inputs = (
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153148e20, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153148cc0, 
+inputs = (
+    "<AVAudioSessionPortDescription: 0x153149d00, type = MicrophoneBuiltIn; name = iPhone Microphone; UID = Built-In Microphone; selectedDataSource = Bottom>"
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x15314a060, type = Receiver; name = Receiver; UID = Built-In Receiver; selectedDataSource = (null)>"
+)>
+LOG SocketEngine: Got message: 42["call:ended"]
+LOG SocketParser: Parsing 2["call:ended"]
+LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [call:ended]; id: -1; placeholders: -1; nsp: /}
+LOG SocketIOClient{/}: Handling event: call:ended with data: []
+call:ended received: []
+I am here
+forceEndCallNotification received, calling endCall()
+📞 [DEBUG] [CALL] call:ended event received
+'userData', true
+📡 Removing event listeners for: bottomtabs_1753775533533
+'🔌 [DEBUG] [SOCKET] Disconnected:', 'io client disconnect'
+[2025-07-29 13:01:09.704][2030844][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:09.704][2030844][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_unregisterEventHandler_5fc0465 params "{}"
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:490] api name RtcEngine_unregisterEventHandler_5fc0465 extened params "{"event":5483094832}"
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_unregisterEventHandler_5fc0465 result 0 outdata {"result":0}
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:09.705][2030844][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+🔄 [AppDelegate] Audio route changed: <AVAudioSessionRouteDescription: 0x153148760, 
+inputs = (
+); 
+outputs = (
+    "<AVAudioSessionPortDescription: 0x153149500, type = Speaker; name = Speaker; UID = Speaker; selectedDataSource = (null)>"
+)>
+'📊 BottomTabs: fetchUnreadCount - attempt:', 1
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_leaveChannel params "{}"
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_leaveChannel result 0 outdata {"result":-7}
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:09.873][2030844][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:09.873][2030844][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_leaveChannel params "{}"
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_leaveChannel result 0 outdata {"result":-7}
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:09.874][2030844][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:09.874][2030844][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+[2025-07-29 13:01:09.875][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_leaveChannel params "{}"
+[2025-07-29 13:01:09.875][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_leaveChannel result 0 outdata {"result":-7}
+[2025-07-29 13:01:09.875][2030844][I][iris_rtc_api_engine.cc:438] api name MediaEngine_release params "{}"
+[2025-07-29 13:01:09.875][2030844][E][iris_rtc_api_engine.cc:504] api name MediaEngine_release result -4 outdata null
+[2025-07-29 13:01:09.876][2030844][I][iris_rtc_api_engine.cc:438] api name LocalSpatialAudioEngine_release params "{}"
+[2025-07-29 13:01:09.876][2030844][I][iris_rtc_api_engine.cc:504] api name LocalSpatialAudioEngine_release result 0 outdata null
+[2025-07-29 13:01:09.876][2030844][I][iris_rtc_api_engine.cc:438] api name RtcEngine_release params "{"sync":false}"
+[2025-07-29 13:01:09.876][2030844][I][iris_rtc_api_engine.cc:504] api name RtcEngine_release result 0 outdata {"result":0}
+[2025-07-29 13:01:09.876][2030844][I][iris_rtc_rendering_impl.cc:49] register video frame renderer observer 0
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+🗂️ [CallEventBridge] Pending call data file removed successfully
+Checking if should show clock-in reminder...
+📡 Removing event listeners for: bottomtabs_1753776069625
+'🔧 [BottomTabs] token:', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MWVmNjk5ODBkNzIxNTNhYWIxYzAzNyIsImlhdCI6MTc1Mzc2NDI0OCwiZXhwIjoxNzU2MzU2MjQ4fQ.dwE2lI02b7C3Foy-l0LlM6Palr91tx3IroBZzHSU8Go'
+📡 Adding event listeners for: bottomtabs_1753776069625
+✅ Using existing WebSocket connection
+'🌐 [API Request] GET chat?search=&roleFilter=all', { timeout: 15000, timestamp: '2025-07-29T08:01:09.883Z' }
+'Current hour:', 13
+'Last popup date from storage:', '2025-07-29T04:44:09.997Z'
+'Is different day:', false
+'Last popup date:', Tue Jul 29 2025 09:44:09 GMT+0500
+'Current date:', Tue Jul 29 2025 13:01:09 GMT+0500
+'🌐 [API Request] GET attendance/today', { timeout: 15000, timestamp: '2025-07-29T08:01:09.885Z' }
+Error setting property 'pointerEvents' of RNSScreenStackHeaderConfig with tag #4603: UIView base class does not support pointerEvent value: box-none
+endCall called
+No current call UUID, nothing to end
+'✅ [API Response] GET attendance/today', { status: 200, timestamp: '2025-07-29T08:01:10.357Z' }
+'Attendance response:', { success: true, data: [] }
+Same day, not showing popup
+'Should show clock-in reminder:', false
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+The action 'GO_BACK' was not handled by any navigator.
+
+Is there any screen to go back to?
+
+This is a development-only warning and won't be shown in production.
+'✅ [API Response] GET chat?search=&roleFilter=all', { status: 200, timestamp: '2025-07-29T08:01:10.933Z' }
+✅ BottomTabs: fetchUnreadCount completed in 1070ms
+'userData', true
+'userData', true
+'userData', true
+💓 Sending heartbeat ping
+💓 Heartbeat pong received

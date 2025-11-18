@@ -1,0 +1,25 @@
+{
+  "aps": {
+    "alert": {
+      "title": "📞 着信",
+      "body": "John Doeから着信中..."
+    },
+    "sound": "ringtone.mp3",
+    "category": "CALL_CATEGORY"
+  },
+  "custom": {
+    "a": {
+      "data": {
+        "callerName": "John Doe",
+        "callerId": "user123",
+        "callerImage": "https://example.com/avatar.jpg",
+        "channelName": "call-user123-receiver456",
+        "token": "006b8550e39abd34b71aefef1f5e777ab5cIAB...",
+        "uid": 12345,
+        "device_id": "device456"
+      },
+      "isCall": true,
+      "type": "call"
+    }
+  }
+} 

@@ -1,0 +1,16 @@
+/* 
+  Localizable.strings
+  ScoutyApp
+
+  Japanese localization for ScoutyApp
+*/
+
+/* Copy menu items */
+"Copy" = "コピー";
+"Cut" = "カット";
+"Paste" = "ペースト";
+"Select" = "選択";
+"Select All" = "すべて選択";
+
+/* Application name */
+"CFBundleDisplayName" = "Scouty"; 

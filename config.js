@@ -1,0 +1,10 @@
+// export const HOSTNAME = 'https://dev-scouty-api.gmlabs-dev.click/api/';
+// export const SOCKET_HOSTNAME = 'https://dev-scouty-api.gmlabs-dev.click/';
+// export const HOSTNAME = 'http://192.168.18.69:3001/api/';
+// export const SOCKET_HOSTNAME = 'http://192.168.18.69:3001/';
+export const HOSTNAME = 'https://dev-scouty-api-muhammad.gmlabs-dev.click/api/';
+export const SOCKET_HOSTNAME = 'https://dev-scouty-api-muhammad.gmlabs-dev.click/';
+// export const HOSTNAME = 'http://scouty-alb-744663286.ap-northeast-1.elb.amazonaws.com/api/';
+// export const SOCKET_HOSTNAME = 'http://scouty-alb-744663286.ap-northeast-1.elb.amazonaws.com/';
+// export const HOSTNAME = 'https://api.code-chat.shop/api/';
+// export const SOCKET_HOSTNAME = 'https://api.code-chat.shop/';

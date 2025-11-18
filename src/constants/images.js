@@ -1,0 +1,21 @@
+export const images = {
+  showPassword: require('../assets/images/show_password.png'),
+  hidePassword: require('../assets/images/hide_password.png'),
+  alert: require('../assets/images/alert.png'),
+  backArrow: require('../assets/images/back-arrow.png'),
+  download: require('../assets/images/download.png'),
+  tick: require('../assets/images/tick.png'),
+  person: require('../assets/images/person.png'),
+  personBgGray: require('../assets/images/person-bg-gray.png'),
+  send: require('../assets/images/send.png'),
+  call: require('../assets/images/call.png'),
+  attachment: require('../assets/images/attachment.png'),
+  mic: require('../assets/images/mic.png'),
+  speaker: require('../assets/images/speaker.png'),
+  phone: require('../assets/images/Vector.png'),
+  loginBg: require('../assets/images/loginBg.png'),
+  logo: require('../assets/images/logo.png'),
+  chatBg: require('../assets/images/login-background.png'),
+  personBg: 'https://scouty-bucket-northeast.s3.ap-northeast-1.amazonaws.com/uploads/1749021671900.jpg',
+
+};
